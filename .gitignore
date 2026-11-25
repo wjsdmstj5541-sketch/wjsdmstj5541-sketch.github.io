@@ -2,3 +2,10 @@
 # 원본 사진 폴더 (웹용 사본은 images/news 에 있음)
 *(보도)/
 SEO-HARU-Portfolio.pdf
+
+# 지원용 보도사진 PDF (공개 사이트에 올리지 않음)
+press.html
+css/press.css
+js/press.js
+make-press-pdf.sh
+*.pdf
