@@ -481,6 +481,25 @@ window.PROJECTS = [
       { src: "images/news/olympic-08.jpg", ratio: "2400/1598", caption: "난간에 붙은 ‘재선거’ 손팻말들.", captionEn: "‘Re-election’ signs taped along a railing." },
       { src: "images/news/olympic-09.jpg", ratio: "2400/1598", caption: "창가에 붙은 구호를 읽는 사람.", captionEn: "A woman reads the notes taped to the windows." },
       { src: "images/news/olympic-10.jpg", ratio: "1599/2400", caption: "태극기를 메고 걸어가는 참가자.", captionEn: "A protester walks past carrying a Korean flag." }
+    ],
+    // follow-up set, shown under its own subtitle after the photos above
+    parts: [
+      {
+        title: "떠나간 투표함, 이후",
+        titleEn: "After the Ballot Boxes Left",
+        date: "2026. 11.",
+        images: [
+          { src: "images/news/olympic-after-01.jpg", ratio: "1142/1600", caption: "‘출입금지 및 퇴거 고지’ 안내판 앞에 손팻말을 들고 앉은 참가자.", captionEn: "A participant sits holding a handwritten sign in front of a no-entry and eviction notice." },
+          { src: "images/news/olympic-after-02.jpg", ratio: "1600/1142", caption: "가림막 앞에서 북을 치고 태극기를 흔드는 참가자들.", captionEn: "Participants beat drums and wave Korean flags in front of a temporary fence." },
+          { src: "images/news/olympic-after-03.jpg", ratio: "1065/1600", caption: "천막 앞에 세워진 안내 게시판.", captionEn: "A notice board standing in front of tents." },
+          { src: "images/news/olympic-after-04.jpg", ratio: "1600/1066", caption: "그늘진 돌 틈에 떨어진 ‘STOP THE STEAL’ 인쇄물.", captionEn: "A “Stop the Steal” printed card lying among stones in the shade." },
+          { src: "images/news/olympic-after-05.jpg", ratio: "1600/1065", caption: "출입 통제선 앞, 지팡이를 짚은 시민과 관리 인력.", captionEn: "A person with a walking stick and a staff member at the entry cordon." },
+          { src: "images/news/olympic-after-06.jpg", ratio: "1600/1066", caption: "‘적치물 이송·보관 안내’ 입간판이 놓인 2-2 출입구.", captionEn: "A notice on the removal and storage of belongings at Gate 2-2." },
+          { src: "images/news/olympic-after-07.jpg", ratio: "1600/1066", caption: "자진 철수 기한을 알리는 현수막이 걸린 2-5 출입구.", captionEn: "A banner giving the deadline for voluntary removal hangs over Gate 2-5." },
+          { src: "images/news/olympic-after-08.jpg", ratio: "1600/1066", caption: "경기장 둘레의 가림막 옆을 지나는 시민.", captionEn: "A passer-by walks along the temporary fence around the arena." },
+          { src: "images/news/olympic-after-09.jpg", ratio: "1600/1066", caption: "문을 닫은 매표소.", captionEn: "The closed ticket box." }
+        ]
+      }
     ]
   }
 ];

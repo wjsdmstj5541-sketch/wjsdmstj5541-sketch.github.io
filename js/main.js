@@ -246,6 +246,12 @@
       plates = (shown.length ? fig(shown[0], 1) : "") + text + cards;
     } else {
       plates = shown.length ? fig(shown[0], 1) + text + shown.slice(1).map((im, k) => fig(im, k + 2)).join("") : text;
+      // follow-up sets (data.js parts): a subtitle, then their photos in the same column; numbering carries on
+      let n = shown.length;
+      viewed = shown.slice();
+      plates += (p.parts || []).map((pt) => `<div class="part-head">
+          <h2>${esc(pt.title)} <span class="mute">${esc(pt.titleEn || "")}</span></h2>${pt.date ? `<span class="mute">${esc(pt.date)}</span>` : ""}
+        </div>` + pt.images.map((im) => { viewed.push(im); return fig(im, ++n); }).join("")).join("");
     }
     plates = `<div class="sheet">${plates}</div>`;
 

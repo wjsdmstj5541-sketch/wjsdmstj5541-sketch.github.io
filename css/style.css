@@ -214,6 +214,9 @@ figure figcaption { margin-top: 8px; }
 .sheet-text p + p { margin-top: var(--line-h); }
 .sheet-text .plate-meta { margin-top: 0; padding-top: 0; border-top: 0; grid-template-columns: 80px 1fr; align-content: start; }
 .sheet .zoom:hover img { opacity: .9; }
+/* follow-up set subtitle inside a project (data.js parts) */
+.part-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--pad); margin: clamp(96px, 10vw, 160px) 0 clamp(20px, 2.2vw, 32px); padding-bottom: 8px; border-bottom: 1px solid currentColor; }
+.part-head h2 { font: inherit; }
 /* comp card: 1 large + 2×2 small; the card's shape follows its first photo (aspect = 2 × photo ratio, set inline) */
 .card + .card { margin-top: clamp(64px, 7vw, 112px); }
 .card-label { margin-bottom: 8px; }
